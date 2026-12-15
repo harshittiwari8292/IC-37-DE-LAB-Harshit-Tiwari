@@ -13,65 +13,35 @@ Welcome to my Digital Electronics Lab repository! This repository contains pract
 
 📂 List of Experiments
 
-Lab 01
+Lab 01 - Verification of AND, OR, NOT and NAND Gates.
 
-Verification of AND, OR, NOT and NAND Gates.
+Lab 02 - Verification of NOR, XOR and XNOR Gates.
 
-Lab 02
+Lab 03 - Construction of Half and Full Subtractor.
 
-Verification of NOR, XOR and XNOR Gates.
+Lab 04 - Study and Verification of De Morgan's Theorem.
 
-Lab 03
+Lab 05 - Familiarization of Logic Gate ICs (7404, 7432, 7408).
 
-Construction of Half and Full Subtractor.
+Lab 06 - Familiarization of Logic Gate ICs (7400, 7404, 7486).
 
-Lab 04
+Lab 07 - Construction of Half and Full Adder.
 
-Study and Verification of De Morgan's Theorem.
+Lab 08 - Study and Verification of Multiplexer Circuit.
 
-Lab 05
+Lab 09 - Study and Verification of Decoder Circuit.
 
-Familiarization of Logic Gate ICs (7404, 7432, 7408).
+Lab 10 - Study and Verification of Demultiplexer Circuit.
 
-Lab 06
+Lab 11 - Study and Verification of Encoder Circuit.
 
-Familiarization of Logic Gate ICs (7400, 7404, 7486).
+Lab 12 - Study and Verification of R-S Flip-Flop Circuit.
 
-Lab 07
+Lab 13 - Study and Verification of J-K Flip-Flop Circuit.
 
-Construction of Half and Full Adder.
+Lab 14 - Study and Verification of Synchronous Counter.
 
-Lab 08
-
-Study and Verification of Multiplexer Circuit.
-
-Lab 09
-
-Study and Verification of Decoder Circuit.
-
-Lab 10
-
-Study and Verification of Demultiplexer Circuit.
-
-Lab 11
-
-Study and Verification of Encoder Circuit.
-
-Lab 12
-
-Study and Verification of R-S Flip-Flop Circuit.
-
-Lab 13
-
-Study and Verification of J-K Flip-Flop Circuit.
-
-Lab 14
-
-Study and Verification of Synchronous Counter.
-
-Lab 15
-
-Study and Verification of Asynchronous Counter.
+Lab 15 - Study and Verification of Asynchronous Counter.
 
 🎯 Purpose of This Repository
 
