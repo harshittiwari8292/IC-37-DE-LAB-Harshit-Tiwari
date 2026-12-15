@@ -13,22 +13,50 @@ Welcome to my Digital Electronics Lab repository! This repository contains pract
 
 📂 List of Experiments
 
-Lab No.| Experiment Name| Folder Link
-Lab 01| Verification of Basic Logic Gates (AND, OR, NOT, NAND)| "lab_01" (./lab_01/)
-Lab 02| Verification of NOR, XOR and XNOR Gates| "lab_02" (./lab_02/)
-Lab 03| Half and Full Subtractor| "lab_03" (./lab_03/)
-Lab 04| De Morgan's Theorem| "lab_04" (./lab_04/)
-Lab 05| Familiarization of ICs 7404, 7432, 7408| "lab_05" (./lab_05/)
-Lab 06| Familiarization of ICs 7400, 7404, 7486| "lab_06" (./lab_06/)
-Lab 07| Half and Full Adder| "lab_07" (./lab_07/)
-Lab 08| Multiplexer Circuit| "lab_08" (./lab_08/)
-Lab 09| Decoder Circuit| "lab_09" (./lab_09/)
-Lab 10| Demultiplexer Circuit| "lab_10" (./lab_10/)
-Lab 11| Encoder Circuit| "lab_11" (./lab_11/)
-Lab 12| R-S Flip-Flop Circuit| "lab_12" (./lab_12/)
-Lab 13| J-K Flip-Flop Circuit| "lab_13" (./lab_13/)
-Lab 14| Synchronous Counter| "lab_14" (./lab_14/)
-Lab 15| Asynchronous Counter| "lab_15" (./lab_15/)
+Lab 01 – Basic Logic Gates
+"Open Lab 01" (./lab_01/)
+
+Lab 02 – NOR, XOR and XNOR Gates
+"Open Lab 02" (./lab_02/)
+
+Lab 03 – Half and Full Subtractor
+"Open Lab 03" (./lab_03/)
+
+Lab 04 – De Morgan's Theorem
+"Open Lab 04" (./lab_04/)
+
+Lab 05 – Logic Gate ICs (7404, 7432, 7408)
+"Open Lab 05" (./lab_05/)
+
+Lab 06 – Logic Gate ICs (7400, 7404, 7486)
+"Open Lab 06" (./lab_06/)
+
+Lab 07 – Half and Full Adder
+"Open Lab 07" (./lab_07/)
+
+Lab 08 – Multiplexer Circuit
+"Open Lab 08" (./lab_08/)
+
+Lab 09 – Decoder Circuit
+"Open Lab 09" (./lab_09/)
+
+Lab 10 – Demultiplexer Circuit
+"Open Lab 10" (./lab_10/)
+
+Lab 11 – Encoder Circuit
+"Open Lab 11" (./lab_11/)
+
+Lab 12 – R-S Flip-Flop
+"Open Lab 12" (./lab_12/)
+
+Lab 13 – J-K Flip-Flop
+"Open Lab 13" (./lab_13/)
+
+Lab 14 – Synchronous Counter
+"Open Lab 14" (./lab_14/)
+
+Lab 15 – Asynchronous Counter
+"Open Lab 15" (./lab_15/)
 
 🎯 Purpose of This Repository
 
